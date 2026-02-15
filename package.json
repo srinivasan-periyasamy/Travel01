@@ -1,0 +1,18 @@
+{
+  "name": "travel-booking",
+  "version": "1.0.0",
+  "description": "Travel Booking full-stack application",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "seed:admin": "cd server && node scripts/seedAdmin.js",
+    "seed:packages": "cd server && node scripts/seedPackages.js",
+    "seed:reset": "cd server && node scripts/resetDatabase.js",
+    "start": "cd server && node src/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
